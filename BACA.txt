@@ -1,0 +1,8 @@
+MirrorHP v31
+MirrorHP.cs  : source EXE (C# WinForms)
+dex/         : source APK "Mirror Desktop" yang ada di dalem EXE
+desk.apk     : APK jadi (ditanam ke EXE)
+build-exe.sh : build EXE
+dex/build-apk.sh : build APK (jalanin dulu kalau source APK diubah, baru build EXE)
+dex/key.jks  : kunci tanda tangan APK (password: mirrorhp). Jangan disebar ke publik.
+scrcpy gak disertain; di-download otomatis pas EXE pertama kali jalan.

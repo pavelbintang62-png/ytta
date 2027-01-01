@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.mirrorhp.desk" android:versionCode="9" android:versionName="3.2">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="29" />
+  <application android:label="Mirror Desktop" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+    <activity android:name=".Home" android:exported="true" android:launchMode="singleTask"
+      android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden" />
+    <receiver android:name=".Icons" android:exported="true" android:permission="android.permission.DUMP" />
+  </application>
+</manifest>
